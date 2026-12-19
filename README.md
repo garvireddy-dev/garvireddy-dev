@@ -125,7 +125,15 @@ Scanner for common web vulnerabilities, tested against OWASP Juice Shop in an is
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=garvireddy-dev&bg_color=0d1117&color=ef4444&line=ef4444&point=ffffff&area=true&area_color=ef4444&hide_border=true" width="100%"/>
 
 </div>
+<div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/garvireddy-dev/garvireddy-dev/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/garvireddy-dev/garvireddy-dev/output/github-snake.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/garvireddy-dev/garvireddy-dev/output/github-snake.svg" />
+</picture>
+
+</div>
 ---
 
 ## 🤝 Let's Connect
