@@ -2,6 +2,14 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1f2937&height=120&section=header&text=Garvikesh%20Reddy&fontSize=38&fontColor=ffffff&fontAlignY=42&desc=Cybersecurity%20%7C%20Offensive%20Security%20%7C%20Linux&descAlignY=68&descSize=16&descColor=9ca3af" width="100%"/>
 
+<br/>
+
+<a href="https://checkmygit.com/garvireddy-dev?template=bento">
+  <img src="https://img.shields.io/badge/🌐%20View%20My%20Portfolio-b91c1c?style=for-the-badge" alt="View My Portfolio"/>
+</a>
+
+<br/><br/>
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:garvikeshreddym@gmail.com)
 ![Profile Views](https://komarev.com/ghpvc/?username=garvireddy-dev&label=Profile%20Views&color=374151&style=flat-square)
@@ -19,6 +27,7 @@ Second-year B.Tech Computer Science student at SRM Institute of Science and Tech
 | 🔭 **Currently building** | Web application vulnerability scanner |
 | 🌱 **Learning next** | TryHackMe SOC Level 1, AWS Cloud Practitioner |
 | 🎯 **Career goal** | Offensive security, then security leadership (CISO) |
+| 🌐 **Portfolio** | [checkmygit.com/garvireddy-dev](https://checkmygit.com/garvireddy-dev?template=bento) |
 
 ## Featured Projects
 
@@ -59,4 +68,8 @@ Second-year B.Tech Computer Science student at SRM Institute of Science and Tech
 
 ## Contact
 
-Open to internships and collaboration in cybersecurity. Reach me on [LinkedIn](YOUR_LINKEDIN_URL) or at garvikeshreddym@gmail.com.
+Open to internships and collaboration in cybersecurity.
+
+- 🌐 Portfolio: [checkmygit.com/garvireddy-dev](https://checkmygit.com/garvireddy-dev?template=bento)
+- 💼 LinkedIn: [Garvikesh Reddy](YOUR_LINKEDIN_URL)
+- 📧 Email: garvikeshreddym@gmail.com
